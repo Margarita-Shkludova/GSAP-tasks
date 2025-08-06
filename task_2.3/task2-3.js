@@ -1,7 +1,7 @@
 let screenPrice = 20;
 console.log(screenPrice, 'евро за экран');
 let percentage = 10;
-console.log(percentage, '%');
+console.log(percentage, '% подрядчику');
 
 let titleProject = prompt("Название проекта?");
 console.log(titleProject);
