@@ -39,7 +39,7 @@ else if (fullPrice === 0 || fullPrice === 200 || fullPrice === 500) {
     console.log('Уточнить % скидки у менеджера');
 }
 
-// Function to get all service prices
+// Task 2.4 - Function to get all service prices
 const getAllServicePrices = function () {
     return priceService1 + priceService2
 }
